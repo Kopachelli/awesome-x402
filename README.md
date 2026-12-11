@@ -1,3 +1,5 @@
+- [Kopachelli x402 API Fleet](https://github.com/Kopachelli/x402-mcp) — 480+ pay-per-call data endpoints (weather, finance, crypto, news, geo, satellite, LLM media) in USDC on Base, callable per-endpoint or through a stdio MCP server with catalog and auto-pay modes. No accounts; payment is the authentication.
+- [x402-receipt](https://github.com/Kopachelli/x402-receipt) — Zero-dependency TypeScript primitives for verifying x402 payment receipts: EIP-3009 authorization extraction from v1/v2 payloads, decimal-to-atomic conversion without float loss. Seller/auditor side, no ethers/web3. MIT. [npm](https://www.npmjs.com/package/x402-receipt).
 # Awesome X402 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 > ⚡ **The Ultimate x402 Resource Hub** - Everythng you need to build internet-native payments using HTTP 402. Perfect for AI agents, APIs, and micropayments. Build paywalls, monetize services, and enable autonomous agent payments with crypto/USDC. Zero fees, 2-second settlement.
